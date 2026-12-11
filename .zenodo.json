@@ -1,0 +1,23 @@
+{
+  "title": "SKINNY-8 8-bit S-Box at Minimum Multiplicative Depth (AND-Depth 3, 10 Nonlinear / 20 Total Gates, Depth 6)",
+  "upload_type": "software",
+  "description": "<p>An explicit, exhaustively verified (256/256) two-input Boolean circuit for the SKINNY-8 8-bit S-box (Beierle et al., CRYPTO 2016) achieving the theoretical minimum multiplicative depth (AND-depth 3 = ceil(log_2 6)) in 20 total gates (9 NOR + 1 OR + 9 XOR + 1 XNOR) at total combinational depth 6.</p><p>Compared to the standard 4-round definition (16 gates, 8 NOR, AND-depth 4, total depth 8), this circuit reaches the minimum possible AND-depth 3 for FHE, MPC, and low-latency masked hardware at a cost of only +2 nonlinear gates while also reducing total combinational depth from 8 to 6.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SKINNY",
+    "SKINNY-8",
+    "S-box",
+    "AND-depth",
+    "multiplicative depth",
+    "Boolean circuit",
+    "FHE",
+    "MPC",
+    "low-latency masking"
+  ],
+  "version": "1.0.0"
+}

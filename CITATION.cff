@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this circuit, please cite it as below."
+title: "SKINNY-8 8-bit S-Box at Minimum Multiplicative Depth (AND-Depth 3, 20 Gates, Depth 6)"
+type: software
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/verifyhash/skinny8-sbox-and-depth3"
+abstract: "Exhaustively verified (256/256) two-input Boolean circuit for the SKINNY-8 8-bit S-box achieving theoretical-minimum multiplicative depth (AND-depth 3) in 20 total gates (10 nonlinear + 10 linear) at total depth 6, with a zero-dependency Python verifier and SHA-256 manifest."
+keywords:
+  - SKINNY
+  - S-box
+  - AND-depth
+  - Boolean circuit
+  - FHE
+  - MPC
+references:
+  - type: article
+    title: "The SKINNY Family of Block Ciphers and Its Low-Latency Variant MANTIS"
+    authors:
+      - family-names: "Beierle"
+        given-names: "Christof"
+      - family-names: "Jean"
+        given-names: "Jérémy"
+      - family-names: "Kölbl"
+        given-names: "Stefan"
+      - family-names: "Leander"
+        given-names: "Gregor"
+      - family-names: "Moradi"
+        given-names: "Amir"
+      - family-names: "Peyrin"
+        given-names: "Thomas"
+      - family-names: "Sasaki"
+        given-names: "Yu"
+      - family-names: "Sasdrich"
+        given-names: "Pascal"
+      - family-names: "Sim"
+        given-names: "Siang Meng"
+    year: 2016
