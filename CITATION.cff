@@ -1,15 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this circuit, please cite it as below."
-title: "SKINNY-8 8-bit S-Box at Minimum Multiplicative Depth (AND-Depth 3, 20 Gates, Depth 6)"
+title: "SKINNY-8 8-bit S-Box at Optimal Multiplicative Depth (AND-Depth 3, 20 Gates, Depth 6)"
 type: software
 authors:
   - name: "VerifyHash"
     website: "https://verifyhash.com"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-11"
 license: MIT
 repository-code: "https://github.com/verifyhash/skinny8-sbox-and-depth3"
-abstract: "Exhaustively verified (256/256) two-input Boolean circuit for the SKINNY-8 8-bit S-box achieving theoretical-minimum multiplicative depth (AND-depth 3) in 20 total gates (10 nonlinear + 10 linear) at total depth 6, with a zero-dependency Python verifier and SHA-256 manifest."
+doi: "10.5281/zenodo.25086750"
+abstract: "Exhaustively verified (256/256) explicit 2-input Boolean circuit for the SKINNY-8 8-bit S-box at the proven minimum multiplicative depth (AND-depth 3, first shown algebraically by Caforio et al., INDOCRYPT 2021 / ePrint 2021/1425) in 20 total gates (10 nonlinear + 10 linear) and total depth 6, vs. 23 gates and depth 8 for a direct 2-input translation of the 2021 formulas."
 keywords:
   - SKINNY
   - S-box
@@ -40,3 +41,16 @@ references:
       - family-names: "Sim"
         given-names: "Siang Meng"
     year: 2016
+  - type: article
+    title: "Improving First-Order Threshold Implementations of SKINNY"
+    authors:
+      - family-names: "Caforio"
+        given-names: "Andrea"
+      - family-names: "Collins"
+        given-names: "Daniel"
+      - family-names: "Glamočanin"
+        given-names: "Ognjen"
+      - family-names: "Banik"
+        given-names: "Subhadeep"
+    year: 2021
+    url: "https://eprint.iacr.org/2021/1425"
